@@ -1,0 +1,198 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+
+    background:linear-gradient(135deg,#ffe4f2,#f8d7ff,#fce4ec);
+    min-height:100vh;
+    padding:30px;
+
+}
+
+header{
+
+    background:#ffffff;
+    border-radius:15px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0px 5px 15px rgba(0,0,0,.15);
+    margin-bottom:30px;
+
+}
+
+header h1{
+
+    color:#d81b60;
+    font-size:35px;
+    margin-bottom:10px;
+
+}
+
+header p{
+
+    color:#7b1fa2;
+    font-size:18px;
+
+}
+
+.contenedor{
+
+    background:#ffffff;
+    margin-bottom:35px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0px 5px 15px rgba(0,0,0,.12);
+
+}
+
+h2{
+
+    color:#c2185b;
+    margin-bottom:20px;
+    text-align:center;
+
+}
+
+.formulario{
+
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    justify-content:center;
+    margin-bottom:20px;
+
+}
+
+.formulario input{
+
+    width:220px;
+    padding:12px;
+    border:2px solid #f48fb1;
+    border-radius:8px;
+    outline:none;
+    transition:.3s;
+
+}
+
+.formulario input:focus{
+
+    border-color:#ab47bc;
+    box-shadow:0px 0px 8px rgba(171,71,188,.4);
+
+}
+
+button{
+
+    background:#ec407a;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#c2185b;
+    transform:scale(1.05);
+
+}
+
+table{
+
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+
+}
+
+table th{
+
+    background:#d81b60;
+    color:white;
+    padding:12px;
+
+}
+
+table td{
+
+    padding:10px;
+    text-align:center;
+    border:1px solid #f8bbd0;
+
+}
+
+table tr:nth-child(even){
+
+    background:#fff0f6;
+
+}
+
+table tr:hover{
+
+    background:#fce4ec;
+
+}
+
+hr{
+
+    border:none;
+    height:2px;
+    background:#f48fb1;
+    margin:35px 0;
+
+}
+
+.accion-editar{
+
+    background:#ab47bc;
+
+}
+
+.accion-editar:hover{
+
+    background:#8e24aa;
+
+}
+
+.accion-eliminar{
+
+    background:#ef5350;
+
+}
+
+.accion-eliminar:hover{
+
+    background:#c62828;
+
+}
+
+@media(max-width:900px){
+
+    .formulario{
+
+        flex-direction:column;
+        align-items:center;
+
+    }
+
+    .formulario input{
+
+        width:90%;
+
+    }
+
+    table{
+
+        font-size:14px;
+
+    }
+
+}

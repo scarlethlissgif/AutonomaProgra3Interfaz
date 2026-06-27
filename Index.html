@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Biblioteca</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Sistema de Gestión de Biblioteca</h1>
+    <p>CRUD de Autores, Perfiles, Libros y Categorías</p>
+</header>
+
+<!-- ================= AUTORES ================= -->
+
+<section class="contenedor">
+
+    <h2>Gestión de Autores</h2>
+
+    <div class="formulario">
+
+        <input type="hidden" id="autorId">
+
+        <input type="text" id="nombre" placeholder="Nombre">
+
+        <input type="text" id="apellido" placeholder="Apellido">
+
+        <input type="number" id="edad" placeholder="Edad">
+
+        <input type="email" id="correo" placeholder="Correo">
+
+        <button onclick="guardarAutor()">Guardar</button>
+
+    </div>
+
+    <table>
+
+        <thead>
+
+            <tr>
+                <th>ID</th>
+                <th>Nombre</th>
+                <th>Apellido</th>
+                <th>Edad</th>
+                <th>Correo</th>
+                <th>Acciones</th>
+            </tr>
+
+        </thead>
+
+        <tbody id="tablaAutores">
+
+        </tbody>
+
+    </table>
+
+</section>
+
+<hr>
+
+<!-- ================= PERFILES ================= -->
+
+<section class="contenedor">
+
+    <h2>Gestión de Perfiles</h2>
+
+    <div class="formulario">
+
+        <input type="hidden" id="perfilId">
+
+        <input type="text" id="nacionalidad" placeholder="Nacionalidad">
+
+        <input type="text" id="biografia" placeholder="Biografía">
+
+        <input type="text" id="paginaweb" placeholder="Página Web">
+
+        <input type="number" id="autorPerfil" placeholder="ID Autor">
+
+        <button onclick="guardarPerfil()">Guardar</button>
+
+    </div>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>ID</th>
+                <th>Nacionalidad</th>
+                <th>Biografía</th>
+                <th>Página Web</th>
+                <th>Autor</th>
+                <th>Acciones</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="tablaPerfiles">
+
+        </tbody>
+
+    </table>
+
+</section>
+
+<hr>
+
+<!-- ================= LIBROS ================= -->
+
+<section class="contenedor">
+
+    <h2>Gestión de Libros</h2>
+
+    <div class="formulario">
+
+        <input type="hidden" id="libroId">
+
+        <input type="text" id="titulo" placeholder="Título">
+
+        <input type="text" id="descripcionLibro" placeholder="Descripción">
+
+        <input type="number" id="autorLibro" placeholder="ID Autor">
+
+        <button onclick="guardarLibro()">Guardar</button>
+
+    </div>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>ID</th>
+                <th>Título</th>
+                <th>Descripción</th>
+                <th>Autor</th>
+                <th>Acciones</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="tablaLibros">
+
+        </tbody>
+
+    </table>
+
+</section>
+
+<hr>
+
+<!-- ================= CATEGORIAS ================= -->
+
+<section class="contenedor">
+
+    <h2>Gestión de Categorías</h2>
+
+    <div class="formulario">
+
+        <input type="hidden" id="categoriaId">
+
+        <input type="text" id="nombreCategoria" placeholder="Nombre">
+
+        <input type="text" id="descripcionCategoria" placeholder="Descripción">
+
+        <button onclick="guardarCategoria()">Guardar</button>
+
+    </div>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>ID</th>
+                <th>Nombre</th>
+                <th>Descripción</th>
+                <th>Acciones</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="tablaCategorias">
+
+        </tbody>
+
+    </table>
+
+</section>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
